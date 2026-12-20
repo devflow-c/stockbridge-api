@@ -2,7 +2,7 @@
 
 Receive a shipment once, even when a warehouse scanner retries the same request. StockBridge records incoming and outgoing movements alongside their resulting balances in SQLite.
 
-![Sample run with synthetic input](sample.png)
+![Sample run with synthetic input](stockbridge-report-white.png)
 
 ## Run locally
 
