@@ -26,4 +26,4 @@ The fixture starts at 12 filters. Of five requests, only +5 and −4 change inve
 
 The local HTTP server has no authentication. Keep it on loopback. Planned work includes warehouse-level balances and a transactional outbox.
 
-Independent portfolio project in development. Built with AI assistance and synthetic examples. No client data or production credentials are included.
+Independent portfolio project in development. The examples use synthetic data. No client data or production credentials are included.
